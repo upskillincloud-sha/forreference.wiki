@@ -2,6 +2,7 @@
  
 <img width="979" height="585" alt="image" src="https://github.com/user-attachments/assets/7ac1dba2-0c66-4e00-8f0f-7c234faa314f" />
 
+When you get this  error click on default at top
 
 # Create group
  
