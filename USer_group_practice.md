@@ -33,3 +33,14 @@ Error
 
 Create policy
 
+<img width="951" height="377" alt="image" src="https://github.com/user-attachments/assets/21cf7e36-6014-4713-8b69-5430123da9b1" />
+
+
+again error because compartment is not changed
+<img width="935" height="445" alt="image" src="https://github.com/user-attachments/assets/424b51c2-75d5-4ad2-84aa-bdffab662f86" />
+
+
+<img width="957" height="445" alt="image" src="https://github.com/user-attachments/assets/66e4ccfb-18dc-4413-aecb-121c729cd297" />
+
+success
+<img width="951" height="442" alt="image" src="https://github.com/user-attachments/assets/140e8ab2-1b1c-4151-b0c2-3144fbeb9d4a" />
