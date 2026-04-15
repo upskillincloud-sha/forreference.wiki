@@ -10,5 +10,5 @@ Create group
  
 <img width="979" height="359" alt="image" src="https://github.com/user-attachments/assets/7339705d-35c1-45b2-950b-a048ba3dd2c8" />
 
-Create group
+<img width="979" height="424" alt="image" src="https://github.com/user-attachments/assets/31f99e1f-7062-42ca-9b81-87268ff0ed8a" />
 
